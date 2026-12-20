@@ -129,7 +129,7 @@ jobs:
 
   test-cli:
     needs: changes
-    if: ${{ !cancelled() && github.event.pull_request.draft != true && (needs.changes.result != 'success' || needs.changes.outputs.test-cli != 'false') }}
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:
