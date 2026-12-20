@@ -241,3 +241,5 @@ function getMainSidebar(): DefaultTheme.SidebarItem[] {
     },
   ];
 }
+
+// trial: docs site change
