@@ -12,6 +12,16 @@
   },
   "noImpact": [".changeset/*.md", ".github/ISSUE_TEMPLATE/**", "LICENSE"],
   "alwaysRun": ["build", "lint"],
-  "alwaysRunPaths": [".github/**", "package.json", "pnpm-lock.yaml", "pnpm-workspace.yaml", "tsconfig*.json", "tsdown.config.*", "vitest.config.*", ".oxlintrc*", ".oxfmtrc*"],
+  "alwaysRunPaths": [
+    ".github/**",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "tsconfig*.json",
+    "tsdown.config.*",
+    "vitest.config.*",
+    ".oxlintrc*",
+    ".oxfmtrc*"
+  ],
   "markdownOnly": true
 }
