@@ -5,7 +5,7 @@
   "fullBranches": [],
   "workspaces": ["packages/*", "scripts/*", "docs"],
   "jobs": {
-    "test-cli": { "workspaces": ["@changesets/cli"] },
+    "test-cli": { "paths": ["nothing/**"] },
     "test-packages": { "workspaces": ["*"] },
     "docs": { "workspaces": ["@changesets/docs"] },
     "e2e": { "workspaces": ["@changesets/e2e"] }
