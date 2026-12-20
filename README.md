@@ -29,3 +29,5 @@ Changesets is designed to help manage and describe changes, all the way through 
 Changesets has a focus on solving these problems for monorepos, keeping packages that rely on each other up to date, as well as making it easy to make changes to groups of packages. Conceptually, the workflow is also beneficial for single package repos.
 
 Visit https://changesets.dev to learn more.
+
+Trial: Markdown-only change.
