@@ -91,7 +91,7 @@ jobs:
           skip-cache: true
 
       - name: Lint and format
-        run: pnpm lint && pnpm format
+        run: pnpm build && pnpm lint && pnpm format
 
   docs:
     needs: changes
@@ -107,7 +107,7 @@ jobs:
           skip-cache: true
 
       - name: Build the docs
-        run: pnpm docs:build
+        run: pnpm build && pnpm docs:build
 
   e2e:
     needs: changes
