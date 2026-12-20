@@ -60,3 +60,5 @@ ${format(err).replace(process.cwd().replace(/\\/g, "/"), "<cwd>")}
   outro(c.red("🦋 Exited with code 1"));
   process.exit(1);
 }
+
+// trial: cli change
